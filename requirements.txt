@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+anndata
+scanpy
+jax
+jaxlib
+flax
+optax
+tqdm
+seaborn

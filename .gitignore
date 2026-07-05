@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large scientific files
+*.h5ad
+*.h5
+*.hdf5
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.tar
+*.tar.gz
+*.zip
+*.gz
+
+# Logs and outputs
+logs/
+runs/
+outputs/
+checkpoints/
+wandb/
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local/private files
+local_*
+private_*
+*_backup*

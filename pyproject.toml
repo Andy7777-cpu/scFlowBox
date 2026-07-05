@@ -1,0 +1,14 @@
+[project]
+name = "scflowbox"
+version = "1.0.0"
+description = "Potential-guided conditional flow matching for distribution-aware single-cell perturbation modeling."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Yirun Huang"}
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scflowbox*"]

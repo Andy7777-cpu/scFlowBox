@@ -1,0 +1,17 @@
+data_path: /path/to/zebrafish_processed.h5ad
+mode: train_only
+test_condition: cdx4_cdx1a_36
+epochs: 15000
+batch_size: 8
+endpoint_alignment_weight: 0.35
+gate_reg_weight: 0.02
+max_guidance_ratio: 0.20
+direction_weight_max: 0.80
+ema_decay: 0.995
+eval_steps: 100
+log_freq: 1
+n_eval: 512
+early_stop_metric: e_dist
+early_stop_eval_freq: 300
+early_stop_patience: 8
+use_condition_sampler_train_only: true

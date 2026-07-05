@@ -1,0 +1,13 @@
+﻿cff-version: 1.2.0
+message: "If you use scFlowBox, please cite this software and the associated manuscript."
+title: "scFlowBox: Potential-guided conditional flow matching for distribution-aware single-cell perturbation modeling"
+type: software
+authors:
+  - family-names: Huang
+    given-names: Yirun
+version: 1.0.0
+date-released: 2026-06-21
+repository-code: "https://github.com/Andy7777-cpu/scFlowBox"
+license: MIT
+abstract: "scFlowBox is a potential-guided conditional flow matching framework for modeling perturbation-induced single-cell population responses."
+
