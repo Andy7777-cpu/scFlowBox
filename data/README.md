@@ -1,8 +1,17 @@
 # Data and split preparation
 
+## Included study data
+
+The [H5AD data guide](study/README.md) links observed cells, model predictions,
+velocity corrections and a public SciPlex3 count subset. Use the
+[verification script](../examples/verify_study_data.py) to check the files
+and recalculate the Figure 2 errors.
+
 The [toy CSV](test/toy.csv) contains only synthetic numbers. It is the only
-dataset needed to run the example or tests. Run `python data/verify_test_data.py`
+dataset needed for the synthetic quick start. Run `python data/verify_test_data.py`
 to check its SHA-256 digest after normalizing line endings.
+
+## Full benchmark inputs
 
 The links below identify the public source studies or processed-data provider.
 A raw download still requires the filtering, annotations and split preparation
@@ -39,6 +48,6 @@ and feature identifiers and a digest of each input with your experiment.
   alignment reference population is unknown. Keep source cell IDs to check
   that all checkpoint predictions refer to the same ordered controls.
 
-The repository does not include the exact processed datasets, split manifests
+The repository does not include the full processed datasets, split manifests
 or a complete raw-to-processed pipeline. Independently prepared inputs can
 yield different results even when the dimensions and sample counts match.

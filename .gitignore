@@ -59,3 +59,9 @@ results/norman*/
 results/sciplex*/
 results/zebrafish*/
 *.msgpack
+
+# Only the four reviewed demonstration H5ADs are tracked.
+!/data/study/norman2019_observed.h5ad
+!/data/study/norman2019_predictions.h5ad
+!/data/study/norman2019_guidance.h5ad
+!/data/study/sciplex3_24h.h5ad

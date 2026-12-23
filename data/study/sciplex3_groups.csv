@@ -1,0 +1,223 @@
+cell_line,perturbation,dose_value,replicate,n_cells
+A549,Alvespimycin (17-DMAG) HCl,10.0,rep1,8
+A549,Alvespimycin (17-DMAG) HCl,10.0,rep2,8
+A549,Alvespimycin (17-DMAG) HCl,100.0,rep1,8
+A549,Alvespimycin (17-DMAG) HCl,100.0,rep2,8
+A549,Alvespimycin (17-DMAG) HCl,1000.0,rep1,8
+A549,Alvespimycin (17-DMAG) HCl,1000.0,rep2,8
+A549,Alvespimycin (17-DMAG) HCl,10000.0,rep1,8
+A549,Alvespimycin (17-DMAG) HCl,10000.0,rep2,8
+A549,Belinostat (PXD101),10.0,rep1,8
+A549,Belinostat (PXD101),10.0,rep2,8
+A549,Belinostat (PXD101),100.0,rep1,8
+A549,Belinostat (PXD101),100.0,rep2,8
+A549,Belinostat (PXD101),1000.0,rep1,8
+A549,Belinostat (PXD101),1000.0,rep2,8
+A549,Belinostat (PXD101),10000.0,rep1,8
+A549,Belinostat (PXD101),10000.0,rep2,8
+A549,Dacinostat (LAQ824),10.0,rep1,8
+A549,Dacinostat (LAQ824),10.0,rep2,8
+A549,Dacinostat (LAQ824),100.0,rep1,8
+A549,Dacinostat (LAQ824),100.0,rep2,8
+A549,Dacinostat (LAQ824),1000.0,rep1,8
+A549,Dacinostat (LAQ824),1000.0,rep2,8
+A549,Dacinostat (LAQ824),10000.0,rep1,8
+A549,Dacinostat (LAQ824),10000.0,rep2,8
+A549,Flavopiridol HCl,10.0,rep1,8
+A549,Flavopiridol HCl,10.0,rep2,8
+A549,Flavopiridol HCl,100.0,rep1,8
+A549,Flavopiridol HCl,100.0,rep2,8
+A549,Flavopiridol HCl,1000.0,rep1,8
+A549,Flavopiridol HCl,1000.0,rep2,8
+A549,Flavopiridol HCl,10000.0,rep1,8
+A549,Flavopiridol HCl,10000.0,rep2,8
+A549,Givinostat (ITF2357),10.0,rep1,8
+A549,Givinostat (ITF2357),10.0,rep2,8
+A549,Givinostat (ITF2357),100.0,rep1,8
+A549,Givinostat (ITF2357),100.0,rep2,8
+A549,Givinostat (ITF2357),1000.0,rep1,8
+A549,Givinostat (ITF2357),1000.0,rep2,8
+A549,Givinostat (ITF2357),10000.0,rep1,8
+A549,Givinostat (ITF2357),10000.0,rep2,8
+A549,Hesperadin,10.0,rep1,8
+A549,Hesperadin,10.0,rep2,8
+A549,Hesperadin,100.0,rep1,8
+A549,Hesperadin,100.0,rep2,8
+A549,Hesperadin,1000.0,rep1,8
+A549,Hesperadin,1000.0,rep2,8
+A549,Hesperadin,10000.0,rep1,8
+A549,Hesperadin,10000.0,rep2,8
+A549,Quisinostat (JNJ-26481585) 2HCl,10.0,rep1,8
+A549,Quisinostat (JNJ-26481585) 2HCl,10.0,rep2,8
+A549,Quisinostat (JNJ-26481585) 2HCl,100.0,rep1,8
+A549,Quisinostat (JNJ-26481585) 2HCl,100.0,rep2,8
+A549,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep1,8
+A549,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep2,8
+A549,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep1,8
+A549,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep2,8
+A549,TAK-901,10.0,rep1,8
+A549,TAK-901,10.0,rep2,8
+A549,TAK-901,100.0,rep1,8
+A549,TAK-901,100.0,rep2,8
+A549,TAK-901,1000.0,rep1,8
+A549,TAK-901,1000.0,rep2,8
+A549,TAK-901,10000.0,rep1,8
+A549,TAK-901,10000.0,rep2,8
+A549,Tanespimycin (17-AAG),10.0,rep1,8
+A549,Tanespimycin (17-AAG),10.0,rep2,8
+A549,Tanespimycin (17-AAG),100.0,rep1,8
+A549,Tanespimycin (17-AAG),100.0,rep2,8
+A549,Tanespimycin (17-AAG),1000.0,rep1,8
+A549,Tanespimycin (17-AAG),1000.0,rep2,8
+A549,Tanespimycin (17-AAG),10000.0,rep1,8
+A549,Tanespimycin (17-AAG),10000.0,rep2,8
+A549,control,0.0,rep1,64
+A549,control,0.0,rep2,64
+K562,Alvespimycin (17-DMAG) HCl,10.0,rep1,8
+K562,Alvespimycin (17-DMAG) HCl,10.0,rep2,8
+K562,Alvespimycin (17-DMAG) HCl,100.0,rep1,8
+K562,Alvespimycin (17-DMAG) HCl,100.0,rep2,8
+K562,Alvespimycin (17-DMAG) HCl,1000.0,rep1,8
+K562,Alvespimycin (17-DMAG) HCl,1000.0,rep2,8
+K562,Alvespimycin (17-DMAG) HCl,10000.0,rep1,8
+K562,Alvespimycin (17-DMAG) HCl,10000.0,rep2,8
+K562,Belinostat (PXD101),10.0,rep1,8
+K562,Belinostat (PXD101),10.0,rep2,8
+K562,Belinostat (PXD101),100.0,rep1,8
+K562,Belinostat (PXD101),100.0,rep2,8
+K562,Belinostat (PXD101),1000.0,rep1,8
+K562,Belinostat (PXD101),1000.0,rep2,8
+K562,Belinostat (PXD101),10000.0,rep1,8
+K562,Belinostat (PXD101),10000.0,rep2,8
+K562,Dacinostat (LAQ824),10.0,rep1,8
+K562,Dacinostat (LAQ824),10.0,rep2,8
+K562,Dacinostat (LAQ824),100.0,rep1,8
+K562,Dacinostat (LAQ824),100.0,rep2,8
+K562,Dacinostat (LAQ824),1000.0,rep1,8
+K562,Dacinostat (LAQ824),1000.0,rep2,8
+K562,Dacinostat (LAQ824),10000.0,rep1,8
+K562,Dacinostat (LAQ824),10000.0,rep2,8
+K562,Flavopiridol HCl,10.0,rep1,8
+K562,Flavopiridol HCl,10.0,rep2,8
+K562,Flavopiridol HCl,100.0,rep1,8
+K562,Flavopiridol HCl,100.0,rep2,8
+K562,Flavopiridol HCl,1000.0,rep1,8
+K562,Flavopiridol HCl,1000.0,rep2,8
+K562,Flavopiridol HCl,10000.0,rep1,8
+K562,Flavopiridol HCl,10000.0,rep2,3
+K562,Givinostat (ITF2357),10.0,rep1,8
+K562,Givinostat (ITF2357),10.0,rep2,8
+K562,Givinostat (ITF2357),100.0,rep1,8
+K562,Givinostat (ITF2357),100.0,rep2,8
+K562,Givinostat (ITF2357),1000.0,rep1,8
+K562,Givinostat (ITF2357),1000.0,rep2,8
+K562,Givinostat (ITF2357),10000.0,rep1,8
+K562,Givinostat (ITF2357),10000.0,rep2,8
+K562,Hesperadin,10.0,rep1,8
+K562,Hesperadin,10.0,rep2,8
+K562,Hesperadin,100.0,rep1,8
+K562,Hesperadin,100.0,rep2,8
+K562,Hesperadin,1000.0,rep1,8
+K562,Hesperadin,1000.0,rep2,8
+K562,Hesperadin,10000.0,rep1,8
+K562,Hesperadin,10000.0,rep2,8
+K562,Quisinostat (JNJ-26481585) 2HCl,10.0,rep1,8
+K562,Quisinostat (JNJ-26481585) 2HCl,10.0,rep2,8
+K562,Quisinostat (JNJ-26481585) 2HCl,100.0,rep1,8
+K562,Quisinostat (JNJ-26481585) 2HCl,100.0,rep2,8
+K562,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep1,8
+K562,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep2,8
+K562,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep1,8
+K562,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep2,8
+K562,TAK-901,10.0,rep1,8
+K562,TAK-901,10.0,rep2,8
+K562,TAK-901,100.0,rep1,8
+K562,TAK-901,100.0,rep2,8
+K562,TAK-901,1000.0,rep1,8
+K562,TAK-901,1000.0,rep2,8
+K562,TAK-901,10000.0,rep1,8
+K562,TAK-901,10000.0,rep2,8
+K562,Tanespimycin (17-AAG),10.0,rep1,8
+K562,Tanespimycin (17-AAG),10.0,rep2,8
+K562,Tanespimycin (17-AAG),100.0,rep1,8
+K562,Tanespimycin (17-AAG),100.0,rep2,8
+K562,Tanespimycin (17-AAG),1000.0,rep1,8
+K562,Tanespimycin (17-AAG),1000.0,rep2,8
+K562,Tanespimycin (17-AAG),10000.0,rep1,8
+K562,Tanespimycin (17-AAG),10000.0,rep2,8
+K562,control,0.0,rep1,64
+K562,control,0.0,rep2,64
+MCF7,Alvespimycin (17-DMAG) HCl,10.0,rep1,8
+MCF7,Alvespimycin (17-DMAG) HCl,10.0,rep2,8
+MCF7,Alvespimycin (17-DMAG) HCl,100.0,rep1,8
+MCF7,Alvespimycin (17-DMAG) HCl,100.0,rep2,8
+MCF7,Alvespimycin (17-DMAG) HCl,1000.0,rep1,8
+MCF7,Alvespimycin (17-DMAG) HCl,1000.0,rep2,8
+MCF7,Alvespimycin (17-DMAG) HCl,10000.0,rep1,8
+MCF7,Alvespimycin (17-DMAG) HCl,10000.0,rep2,8
+MCF7,Belinostat (PXD101),10.0,rep1,8
+MCF7,Belinostat (PXD101),10.0,rep2,8
+MCF7,Belinostat (PXD101),100.0,rep1,8
+MCF7,Belinostat (PXD101),100.0,rep2,8
+MCF7,Belinostat (PXD101),1000.0,rep1,8
+MCF7,Belinostat (PXD101),1000.0,rep2,8
+MCF7,Belinostat (PXD101),10000.0,rep1,8
+MCF7,Belinostat (PXD101),10000.0,rep2,8
+MCF7,Dacinostat (LAQ824),10.0,rep1,8
+MCF7,Dacinostat (LAQ824),10.0,rep2,8
+MCF7,Dacinostat (LAQ824),100.0,rep1,8
+MCF7,Dacinostat (LAQ824),100.0,rep2,8
+MCF7,Dacinostat (LAQ824),1000.0,rep1,8
+MCF7,Dacinostat (LAQ824),1000.0,rep2,8
+MCF7,Dacinostat (LAQ824),10000.0,rep1,8
+MCF7,Dacinostat (LAQ824),10000.0,rep2,8
+MCF7,Flavopiridol HCl,10.0,rep1,8
+MCF7,Flavopiridol HCl,10.0,rep2,8
+MCF7,Flavopiridol HCl,100.0,rep1,8
+MCF7,Flavopiridol HCl,100.0,rep2,8
+MCF7,Flavopiridol HCl,1000.0,rep1,8
+MCF7,Flavopiridol HCl,1000.0,rep2,8
+MCF7,Flavopiridol HCl,10000.0,rep1,5
+MCF7,Flavopiridol HCl,10000.0,rep2,8
+MCF7,Givinostat (ITF2357),10.0,rep1,8
+MCF7,Givinostat (ITF2357),10.0,rep2,8
+MCF7,Givinostat (ITF2357),100.0,rep1,8
+MCF7,Givinostat (ITF2357),100.0,rep2,8
+MCF7,Givinostat (ITF2357),1000.0,rep1,8
+MCF7,Givinostat (ITF2357),1000.0,rep2,8
+MCF7,Givinostat (ITF2357),10000.0,rep1,8
+MCF7,Givinostat (ITF2357),10000.0,rep2,8
+MCF7,Hesperadin,10.0,rep1,8
+MCF7,Hesperadin,10.0,rep2,8
+MCF7,Hesperadin,100.0,rep1,8
+MCF7,Hesperadin,100.0,rep2,8
+MCF7,Hesperadin,1000.0,rep1,8
+MCF7,Hesperadin,1000.0,rep2,8
+MCF7,Hesperadin,10000.0,rep1,8
+MCF7,Hesperadin,10000.0,rep2,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,10.0,rep1,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,10.0,rep2,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,100.0,rep1,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,100.0,rep2,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep1,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,1000.0,rep2,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep1,8
+MCF7,Quisinostat (JNJ-26481585) 2HCl,10000.0,rep2,8
+MCF7,TAK-901,10.0,rep1,8
+MCF7,TAK-901,10.0,rep2,8
+MCF7,TAK-901,100.0,rep1,8
+MCF7,TAK-901,100.0,rep2,8
+MCF7,TAK-901,1000.0,rep1,8
+MCF7,TAK-901,1000.0,rep2,8
+MCF7,TAK-901,10000.0,rep1,8
+MCF7,TAK-901,10000.0,rep2,8
+MCF7,Tanespimycin (17-AAG),10.0,rep1,8
+MCF7,Tanespimycin (17-AAG),10.0,rep2,8
+MCF7,Tanespimycin (17-AAG),100.0,rep1,8
+MCF7,Tanespimycin (17-AAG),100.0,rep2,8
+MCF7,Tanespimycin (17-AAG),1000.0,rep1,8
+MCF7,Tanespimycin (17-AAG),1000.0,rep2,8
+MCF7,Tanespimycin (17-AAG),10000.0,rep1,8
+MCF7,Tanespimycin (17-AAG),10000.0,rep2,8
+MCF7,control,0.0,rep1,64
+MCF7,control,0.0,rep2,64

@@ -2,7 +2,7 @@
 
 **Potential-guided conditional flow matching for single-cell perturbation response modeling**
 
-**Software 1.1.0** · [Quick start](#install-and-run) · [Results](#selected-results) · [Experiments](#experiments) · [Data](data/README.md) · [Reproducibility](docs/reproducibility.md)
+**Software 1.1.0** · [Quick start](#install-and-run) · [Results](#selected-results) · [Experiments](#experiments) · [H5AD data](#study-data) · [Reproducibility](docs/reproducibility.md)
 
 scFlowBox predicts how a perturbation changes both the **location** and the
 **shape** of a cell population. Starting from control cells, it combines a
@@ -144,13 +144,31 @@ population scores. The first execution includes JAX compilation.
 For a virtual environment, pinned packages and GPU setup, see
 [environments](environments/README.md). Run scripts from the repository root.
 
+## Study data
+
+[H5AD downloads and data guide](data/study/README.md).
+The example data below can be inspected without a GPU.
+
+| Data | Download | Contents |
+| --- | --- | --- |
+| Norman2019 · Figure 2 | [Observed](data/study/norman2019_observed.h5ad) · [Predicted](data/study/norman2019_predictions.h5ad) | 1,244 measured cells and 7,500 predicted states in 50 PCs |
+| Norman2019 · Figure 3 | [Guidance](data/study/norman2019_guidance.h5ad) · [Scores](data/study/norman2019_potentials.csv) | 500 controls evaluated under four perturbations, with full-scale corrections |
+| SciPlex3 · 24 h | [Counts](data/study/sciplex3_24h.h5ad) · [Group sizes](data/study/sciplex3_groups.csv) | 2,104 cells across three cell lines, nine drugs and matched controls |
+
+After installation, check all files and recompute the 15 pairs of shift and
+shape errors in Figure 2.
+
+```bash
+python examples/verify_study_data.py
+```
+
 ## Experiments
 
 The three study workflows start from **processed inputs**. Each guide gives
 the required fields, split conventions, command lines and output formats.
-The repository includes the synthetic example. Large expression matrices,
-original split files, trained weights and third-party predictions are separate
-inputs. See [data preparation](data/README.md) before launching training.
+The bundled files support example analyses. Full training requires the
+original processed matrices and splits. Full benchmark comparisons also
+require external model outputs. See [data preparation](data/README.md) before launching training.
 
 | Experiment | Held-out unit | Prediction space | Training and evaluation |
 | --- | --- | --- | --- |
