@@ -1,14 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "scflowbox"
-version = "1.0.0"
-description = "Potential-guided conditional flow matching for distribution-aware single-cell perturbation modeling."
-requires-python = ">=3.10"
+version = "1.1.0"
+description = "Potential-guided conditional flow matching for single-cell perturbation response modeling"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
 license = {text = "MIT"}
-authors = [
-  {name = "Yirun Huang"}
-]
-dependencies = []
+authors = [{name = "Yirun Huang"}]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5", "PyYAML==6.0.3"]
+
+[project.urls]
+Repository = "https://github.com/Andy7777-cpu/scFlowBox"
+Issues = "https://github.com/Andy7777-cpu/scFlowBox/issues"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["scflowbox*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

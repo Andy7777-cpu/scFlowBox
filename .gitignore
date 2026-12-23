@@ -36,3 +36,26 @@ Thumbs.db
 local_*
 private_*
 *_backup*
+
+# Local environments and package builds
+.venv/
+.env
+.env.*
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+data/raw/
+data/processed/
+*.parquet
+*.safetensors
+
+# Local processed splits, training products and parameter trees
+data/norman2019/
+data/sciplex3/
+results/norman*/
+results/sciplex*/
+results/zebrafish*/
+*.msgpack
