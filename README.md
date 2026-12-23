@@ -2,15 +2,121 @@
 
 **Potential-guided conditional flow matching for single-cell perturbation response modeling**
 
-scFlowBox predicts how a perturbation changes the distribution of cell states.
-Starting from control cells, the model combines a conditional velocity with a
-learned correction derived from a scalar potential. An adaptive gate controls
-the contribution of this correction. The model predicts a population of cell
-states. Individual paths are model trajectories, without observed cell-to-cell
-matches.
+**Software 1.1.0** · [Quick start](#install-and-run) · [Results](#selected-results) · [Experiments](#experiments) · [Data](data/README.md) · [Reproducibility](docs/reproducibility.md)
 
-**Software 1.1.0** · [Quick example](examples/README.md) · [Data](data/README.md) ·
-[Reproducibility](docs/reproducibility.md) · [Figure and table guide](experiments/figure_provenance.md)
+scFlowBox predicts how a perturbation changes both the **location** and the
+**shape** of a cell population. Starting from control cells, it combines a
+conditional velocity with a learned correction. The model projects the gradient of a learned
+potential, then uses an adaptive gate to weight each projected feature.
+
+![scFlowBox workflow from control cells and perturbation inputs to a predicted population, with a closer view of controlled potential guidance.](docs/figures/overview.png)
+
+<details>
+<summary><strong>Explore the model architecture</strong></summary>
+
+The blue branch combines features from velocity blocks 1, 2 and 4. The
+purple branch computes and projects the potential gradient. The green branch
+gates the correction before decoding. The dashed arrow follows the next
+Euler step during prediction.
+
+![Architecture diagram showing the shared encoder, multi-layer feature fusion, conditional potential, adaptive gate and velocity decoder.](docs/figures/architecture.png)
+
+[Model implementation](scflowbox/gf0415.py) · [Training step](experiments/revision/train_step.py)
+
+</details>
+
+## Selected results
+
+These plots show the study results. The [quick example](examples/README.md)
+uses synthetic data.
+
+[Full-resolution figures](docs/figures) · [Figure and table guide](experiments/figure_provenance.md)
+
+### How performance varies across perturbations
+
+On **SciPlex3**, scFlowBox reduced energy distance by **54.3%** relative
+to CellFlow across splits 6–10. On **Norman2019**, the result depended on
+whether either gene in a held-out pair had been perturbed individually
+during training. On **Zebrafish**, scFlowBox had higher centroid accuracy
+but also higher energy distance.
+
+![Four radar plots comparing scFlowBox with CellFlow on two Norman2019 gene-pair subsets, SciPlex3 and Zebrafish.](docs/figures/radars.png)
+
+**Reading the radars.** Farther from the center means better performance
+on each axis. Percentages show the change in the original metric relative
+to CellFlow. For an error metric marked ↓, a negative change is favorable.
+The Norman2019 comparison uses CellFlow retrained with ESM-2 features.
+
+<details>
+<summary><strong>Unseen genes and held-out drugs</strong> · four additional test settings</summary>
+
+When neither gene in a pair had been perturbed individually during training,
+CellFlow had higher centroid accuracy than scFlowBox (0.656 versus 0.516).
+On SciPlex3, scFlowBox had lower energy distance in both the pooled splits
+6–9 and the out-of-distribution split 10.
+
+![Additional radar plots for unseen single genes, gene pairs with neither target seen individually, SciPlex3 splits 6–9 and split 10.](docs/figures/subsets.png)
+
+</details>
+
+<details>
+<summary><strong>SciPlex3</strong> · drug response across three cell lines</summary>
+
+Across splits 6–10, scFlowBox had the lowest energy distance (0.157) and
+MMD (0.016) among the six methods in the upper row. In the lower row,
+kNN-ECFP had the highest centroid accuracy (0.577).
+
+![SciPlex3 bar charts showing distributional errors, variation across cells, response correlations, RMSE and centroid accuracy.](docs/figures/sciplex3.png)
+
+[Run the SciPlex3 analysis](experiments/revision/README_sciplex3.md)
+
+</details>
+
+<details>
+<summary><strong>Zebrafish</strong> · eight held-out perturbation and stage combinations</summary>
+
+Centroid accuracy was 0.929 for scFlowBox and 0.911 for CellFlow. Energy
+distance was 0.329 and 0.283, respectively. Differences between developmental
+stages may help distinguish the conditions.
+
+![Zebrafish bar charts comparing aligned-space errors, response correlations and centroid accuracy across eight held-out combinations.](docs/figures/zebrafish.png)
+
+[Run the Zebrafish analysis](experiments/zebrafish/README.md)
+
+</details>
+
+### Population shift and shape
+
+For **FOXL2** and **JUN**, scFlowBox had the lowest shift and shape errors
+among the five methods shown. For **CDKN1B**, CellFlow predicted the population
+mean more closely, while scFlowBox better matched the centered distribution.
+
+![Observed and predicted Norman2019 cell populations for FOXL2, JUN and CDKN1B across ridge regression, MLP, CellFlow, STATE and scFlowBox.](docs/figures/norman.png)
+
+Gray points show control cells, black points show observed perturbed cells
+and colors identify predictions. The plots show two principal components.
+Both errors use all 50 components.
+
+### How guidance changes the velocity
+
+Blue and green arrows show the predicted velocities before and after
+guidance. The purple correction connects their tips at the same scale.
+The dashed insets show direction only. These arrows represent model
+predictions for individual cells. The experiment measured populations
+without paired cell trajectories.
+
+![Potential fields and velocity corrections for ARID1A, DUSP9, PRDM1 and SPI1 on Norman2019.](docs/figures/guidance.png)
+
+<details>
+<summary><strong>Potential scores</strong> · control and perturbed cells for the same four genes</summary>
+
+Median scores were lower in perturbed cells for all four examples.
+The contrastive objective allows either group to have the higher score.
+Open circles mark the medians and thick lines span the interquartile ranges.
+
+![Potential score densities and individual cells for the four conditions, with controls in gray and perturbed cells in red.](docs/figures/scores.png)
+
+</details>
 
 ## Install and run
 
